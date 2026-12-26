@@ -1,0 +1,29 @@
+QDialog#photon,QSplitter {background:@base@;}
+QFrame#paper,QTabWidget::pane,QWidget#page {background:@paper@;border:1px solid @border@;}
+QWidget {font:9pt "Microsoft YaHei UI";color:@ink@;}
+QLabel,QCheckBox {background:transparent;color:@ink@;}
+QLabel#heading {font-size:18px;font-weight:600;color:@heading@;}
+QLabel#section {font-size:14px;font-weight:600;color:@heading@;}
+QLabel#hint {color:@muted@;padding:4px;}
+QLabel#formula {background:@hover@;color:@accent@;padding:5px;}
+QPushButton,QComboBox,QSpinBox,QLineEdit {min-height:25px;border:1px solid @line@;border-radius:3px;padding:0 5px;background:@paper@;color:@ink@;selection-background-color:#1469ad;selection-color:white;placeholder-text-color:@muted@;}
+QPushButton {background:@button@;padding:0 9px;min-height:27px;}
+QPushButton:hover,QPushButton:checked {background:@hover@;border-color:@accent@;}
+QPushButton#blue,QPushButton#teal {background:#1469ad;border-color:#1469ad;color:white;}
+QPushButton#teal {background:#087e7c;border-color:#087e7c;}
+QPushButton#blue:hover,QPushButton#teal:hover {background:#10568e;}
+QPushButton:disabled,QLineEdit:disabled,QComboBox:disabled,QSpinBox:disabled {color:@muted@;background:@base@;}
+QLineEdit:focus,QComboBox:focus,QSpinBox:focus {border-color:@accent@;}
+QListWidget,QTableWidget,QComboBox QAbstractItemView {background:@paper@;color:@ink@;alternate-background-color:@base@;border:1px solid @border@;gridline-color:@border@;selection-background-color:@hover@;selection-color:@heading@;}
+QListWidget::item {padding:6px 2px;}
+QHeaderView,QHeaderView::section,QTableCornerButton::section {padding:4px;background:@button@;color:@heading@;border:none;border-right:1px solid @paper@;}
+QTabWidget::pane {border:0;background:@paper@;}
+QTabBar::tab {padding:7px 12px;margin-right:3px;background:@button@;color:@ink@;}
+QTabBar::tab:selected {background:#1469ad;color:white;}
+QSplitter::handle {background:@base@;}
+QScrollArea {background:@paper@;border:0;}
+QToolTip {background:@paper@;color:@ink@;}
+QDialog, QMessageBox {background-color:@base@;color:@ink@;}
+QTextBrowser {background-color:@paper@;color:@ink@;border:1px solid @line@;padding:12px;font-size:10pt;selection-background-color:#1469ad;selection-color:white;}
+QListWidget#groupList::item {padding:1px 2px;}
+QDoubleSpinBox {color:@ink@;background:@paper@;border:1px solid @line@;min-height:25px;}

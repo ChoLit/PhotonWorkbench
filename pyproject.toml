@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "photon-workbench"
+version = "1.7.3"
+requires-python = ">=3.10"
+dependencies = ["spcm-tagger[gui]==1.7.3"]
+
+[tool.setuptools]
+packages = ["photon_workbench"]
+
+[tool.setuptools.package-data]
+photon_workbench = ["*.qss"]

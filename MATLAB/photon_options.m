@@ -1,0 +1,6 @@
+function o=photon_options()
+% Times are microseconds, except for coincidence parameters (ns).
+o=struct('Channels',[],'Groups',"All:*",'Repeat',[],'Bin_us',1,'ROI_us',[],...
+ 'Width_us',[],'SEM',"Loop",'Pair',[],'DelayBin_ns',10,'Limit_ns',500,...
+ 'Frames',1,'Rule',"",'Camera',"",'Mask',[],'Variables',strings(0,1));
+end
